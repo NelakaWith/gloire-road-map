@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@primeuix/themes": "^1.2.3",
-    "@primevue/forms": "^4.3.9",
+    "@primevue/forms": "^5.0.0",
     "axios": "^1.6.8",
     "chart.js": "^4.4.0",
     "chartjs-adapter-date-fns": "^3.0.0",
